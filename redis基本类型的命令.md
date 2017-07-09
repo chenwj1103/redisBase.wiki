@@ -107,3 +107,11 @@
 - PFADD key element [element ...]  `将元素添加至 HyperLogLog  如果 HyperLogLog 的基数估算值在命令执行之后出现了变化， 那么命令返回 1 ， 否则返回 0 。`
 - PFCOUNT key [key ...]  `返回给定 HyperLogLog 的基数估算值`
 - PFMERGE destkey sourcekey [sourcekey ...]   `合并多个 HyperLogLog `
+#  geospatial indexes
+-  GEOADD key longitude latitude member [longitude latitude member ...]  `将指定的地理空间位置（纬度、经度、名称）添加到指定的key中。这些数据将会存储到sorted set`
+- GEODIST key member1 member2 [unit] 
+    `返回两个给定位置之间的距离。
+    指定单位的参数 unit   m/km/mi/ft`
+- GEOHASH key member [member ...]  `返回一个或多个位置元素的 Geohash 表示`
+- GEOPOS key member [member ...]  `从key里返回所有给定位置元素的位置（经度和纬度）。`
+
